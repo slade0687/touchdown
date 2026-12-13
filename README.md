@@ -1,6 +1,6 @@
 # Touchdown 3D
 
-Land a lunar module on a space-station dock without crashing, running out of fuel, or straying into the Warden's airspace.
+Land a lander on space-station docks across five worlds (the Moon, Mars, an asteroid, the ice world Glacia and the volcanic Ignis) without crashing, running out of fuel, or straying into the Warden's airspace.
 
 **Play:** https://slade0687.github.io/touchdown/
 
